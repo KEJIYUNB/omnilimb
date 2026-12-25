@@ -1,0 +1,14 @@
+{
+  "key.categories.morphtool": "Omnilimb",
+  "key.morphtool.toggle_slot": "Toggle 10th Omnilimb Slot",
+  "gui.morphtool.inventory_button": "Omnilimb",
+  "gui.morphtool.upgrade.title": "Omnilimb Loadout (Any Order)",
+  "gui.morphtool.combat_mode.sword": "Mob: Sword",
+  "gui.morphtool.combat_mode.axe": "Mob: Axe",
+  "gui.morphtool.proximity.off": "Nearby: Off",
+  "gui.morphtool.proximity.range": "Nearby: %s Blk",
+  "gui.morphtool.standing_crit.on": "Auto Crit: On",
+  "gui.morphtool.standing_crit.off": "Auto Crit: Off",
+  "gui.morphtool.skin_mimic.on": "Skin Mimic: On",
+  "gui.morphtool.skin_mimic.off": "Skin Mimic: Off"
+}

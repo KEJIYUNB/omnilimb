@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="万化臂 (Omnilimb)"
+logoFile="logo.png"
+authors="${mod_authors}"
+description='''为原版快捷栏拓展第 10 格「万化臂」栏位。
+在背包自由放入镐、斧、铲、锄、剑、剪刀等工具（不含盾牌）后，准心对准不同目标或生物进入近身身位时，手臂将通过 3D 微颗粒重组实时幻化为与玩家皮肤同色的立体武器/工具；支持隔草直击生物、联机好友同步显示，附魔原样生效且免除耐久损耗。'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

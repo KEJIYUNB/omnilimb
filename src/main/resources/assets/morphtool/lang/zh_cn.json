@@ -1,0 +1,14 @@
+{
+  "key.categories.morphtool": "万化臂",
+  "key.morphtool.toggle_slot": "切换第 10 格万化臂栏",
+  "gui.morphtool.inventory_button": "万化臂",
+  "gui.morphtool.upgrade.title": "万化臂（自由放入任意工具）",
+  "gui.morphtool.combat_mode.sword": "对准生物：剑",
+  "gui.morphtool.combat_mode.axe": "对准生物：斧",
+  "gui.morphtool.proximity.off": "近身化形：关",
+  "gui.morphtool.proximity.range": "近身化形：%s身位",
+  "gui.morphtool.standing_crit.on": "平地暴击：开",
+  "gui.morphtool.standing_crit.off": "平地暴击：关",
+  "gui.morphtool.skin_mimic.on": "皮肤同色：开",
+  "gui.morphtool.skin_mimic.off": "皮肤同色：关"
+}
